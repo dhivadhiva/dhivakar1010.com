@@ -158,6 +158,7 @@
     { title: 'ApiWorkbench — API Client', sub: 'Dart / Flutter · v1.5.0 · Google Play · Snap Store · MS Store · PPA', category: 'Project', url: 'https://github.com/Dhiva-Labs/ApiWorkbench', icon: '⚡' },
     { title: 'CloudDrop — Upload-only Cloud Folder', sub: 'Rust · Snap Store · MS Store', category: 'Project', url: 'https://github.com/Dhiva-Labs/CloudDrop', icon: '☁️' },
     { title: 'CrossShell — Linux ↔ Windows Remote', sub: 'Dart / Rust · SSH · Remote Desktop', category: 'Project', url: 'https://github.com/Dhiva-Labs/CrossShell', icon: '🔗' },
+    { title: 'Hopwyn — One Mouse & Keyboard for Every Computer', sub: 'Rust · Linux developer preview · Android trackpad', category: 'Project', url: 'https://github.com/Dhiva-Labs/hopwyn', icon: '🖱️' },
     { title: 'DiskRescue — Photo & Video Recovery', sub: 'Rust · Linux · Windows', category: 'Project', url: 'https://github.com/Dhiva-Labs/DiskRescue', icon: '💽' },
     { title: 'Kilonova — Monero Wallet', sub: 'Dart / Rust · Full node & LWS', category: 'Project', url: 'https://github.com/Dhiva-Labs/kilonova', icon: '🪐' },
     { title: 'BranchPilot — Visual Git GUI', sub: 'Dart / Flutter · Snap Store', category: 'Project', url: 'https://snapcraft.io/branchpilot', icon: '🌿' },
