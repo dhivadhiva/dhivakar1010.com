@@ -155,7 +155,7 @@
 
   const COMMANDS = [
     { title: 'Circuit Lab — Electronics Simulator', sub: 'Flutter · Web · Linux · Windows · v1.0.0', category: 'Project', url: 'https://circuitlab.dhivalabs.com', icon: '🔌' },
-    { title: 'ApiWorkbench — API Client', sub: 'Dart / Flutter · Google Play · Snap Store · MS Store', category: 'Project', url: 'https://github.com/Dhiva-Labs/ApiWorkbench', icon: '⚡' },
+    { title: 'ApiWorkbench — API Client', sub: 'Dart / Flutter · v1.5.0 · Google Play · Snap Store · MS Store · PPA', category: 'Project', url: 'https://github.com/Dhiva-Labs/ApiWorkbench', icon: '⚡' },
     { title: 'CloudDrop — Upload-only Cloud Folder', sub: 'Rust · Snap Store · MS Store', category: 'Project', url: 'https://github.com/Dhiva-Labs/CloudDrop', icon: '☁️' },
     { title: 'CrossShell — Linux ↔ Windows Remote', sub: 'Dart / Rust · SSH · Remote Desktop', category: 'Project', url: 'https://github.com/Dhiva-Labs/CrossShell', icon: '🔗' },
     { title: 'DiskRescue — Photo & Video Recovery', sub: 'Rust · Linux · Windows', category: 'Project', url: 'https://github.com/Dhiva-Labs/DiskRescue', icon: '💽' },
@@ -170,7 +170,9 @@
     { title: 'Monero FCMP++ — Upstream Fix', sub: 'Monero · 1 merged pull request · C++', category: 'Upstream', url: 'https://github.com/seraphis-migration/monero/pull/509', icon: '🔧' },
     { title: 'Crubit — Upstream Fix', sub: 'Google · 1 merged pull request · Rust / C++', category: 'Upstream', url: 'https://github.com/google/crubit/pull/3027', icon: '🔧' },
     { title: 'Rune — Upstream Fix', sub: 'Rune IDE · 1 merged pull request · Go', category: 'Upstream', url: 'https://github.com/unstablebuild/rune/pull/218', icon: '🔧' },
-    { title: 'All Upstream Pull Requests', sub: 'Rust · Monero · Google · Rune · Microsoft · Discord · Coinbase · Base', category: 'Upstream', url: 'https://github.com/search?q=is%3Apr+author%3Adhivadhiva+-user%3Adhivadhiva+-org%3ADhiva-Labs&type=pullrequests', icon: '🌍' },
+    { title: 'Nearby Connections — Upstream Fixes', sub: 'Google · 10 pull requests in review · C++ / Dart', category: 'Upstream', url: 'https://github.com/google/nearby/pulls?q=is%3Apr+author%3Adhivadhiva', icon: '🔧' },
+    { title: 'nginx — Upstream Fix', sub: 'nginx · in review · QUIC & mp4 · C', category: 'Upstream', url: 'https://github.com/nginx/nginx/pull/2020', icon: '🔧' },
+    { title: 'All Upstream Pull Requests', sub: 'Rust · Monero · Google · Rune · Microsoft · Discord · Coinbase · Base · nginx', category: 'Upstream', url: 'https://github.com/search?q=is%3Apr+author%3Adhivadhiva+-user%3Adhivadhiva+-org%3ADhiva-Labs&type=pullrequests', icon: '🌍' },
     { title: 'Dhiva-Labs Official Site', sub: 'dhivalabs.com · 50+ Projects', category: 'External', url: 'https://dhivalabs.com/', icon: '🌐' },
     { title: 'Sponsor Dhiva-Labs', sub: 'github.com/sponsors/Dhiva-Labs', category: 'External', url: 'https://github.com/sponsors/Dhiva-Labs', icon: '💖' },
     { title: 'View Professional Résumé', sub: 'Interactive & Printable PDF View', category: 'Navigation', url: 'resume.html', icon: '📄' },
