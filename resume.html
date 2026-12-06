@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Résumé — Dhivakar Rajaram</title>
-  <meta name="description" content="Résumé of Dhivakar Rajaram — Senior Software Engineer, AI and backend systems." />
+  <meta name="description" content="Résumé of Dhivakar Rajaram — Senior Software Engineer, backend and systems in C++, Rust, Go and Python." />
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="shortcut icon" href="favicon.svg" />
@@ -60,8 +60,8 @@
         <header class="r-header">
           <div class="r-header-left">
             <h1 class="r-name">Dhivakar Rajaram</h1>
-            <p class="r-title">Senior Software Engineer · AI &amp; Backend Systems</p>
-            <p class="r-subtitle mono">Research-to-Production · Full-Stack · Privacy Systems</p>
+            <p class="r-title">Senior Software Engineer · Backend &amp; Systems</p>
+            <p class="r-subtitle mono">C++ · Rust · Go · Python · Research to production</p>
           </div>
           <div class="r-header-right">
             <div class="r-contact-line">
@@ -97,7 +97,7 @@
         <section class="r-section">
           <h2 class="r-section-title">Professional Summary</h2>
           <p class="r-summary">
-            Software engineer with nearly five years at startups, almost three as sole tech lead, leading zero-to-one product development. Adept at translating complex research into secure, scalable, production-grade systems. Experienced in distributed system design, privacy-preserving cryptography, local AI/RAG architectures, and technical leadership across cross-functional teams. Founder of <strong>Dhiva-Labs</strong> (dhivalabs.com), an independent software laboratory with <strong>50+ projects</strong>, released through Google Play, the Snap Store, Microsoft Store, a Launchpad PPA, Firefox Add-ons, the Chrome Web Store and GitHub Releases, and an upstream contributor to Rust, Monero, Google, Rune, Microsoft, Discord, Coinbase and nginx open-source projects (14 merged pull requests).
+            Senior software engineer with 5 years at startups, 3 as sole tech lead, shipping C++, Rust, Go and Python from research to production on distributed systems, including a chain live on mainnet. Cares about failure behaviour: resumable transfers, fault-injection tests, sealed trust stores and encrypted data. 14 upstream pull requests merged through maintainers' review (Monero, Google, Rust's Cargo, Rune), with 24 more under review. Uses AI coding agents daily, planning and reviewing the work.
           </p>
         </section>
 
@@ -107,96 +107,117 @@
         <section class="r-section">
           <h2 class="r-section-title">Work Experience</h2>
 
-          <!-- Dhiva-Labs -->
-          <div class="r-job">
-            <div class="r-job-header">
-              <div class="r-job-left">
-                <h3 class="r-job-role">Founder</h3>
-                <p class="r-job-company">Dhiva-Labs (dhivalabs.com)</p>
-              </div>
-              <div class="r-job-right">
-                <span class="r-job-date mono">Apr 2026 — Present</span>
-                <span class="r-job-location mono">Chennai, India</span>
-              </div>
+        <div class="r-job">
+          <div class="r-job-header">
+            <div class="r-job-left">
+              <h3 class="r-job-role">Blockchain Developer</h3>
+              <p class="r-job-company">Zodiako Ltd</p>
             </div>
-            <ul class="r-bullets">
-              <li>Founded an independent software laboratory building open-source applications, AI gateways, developer tools, and systems engineering.</li>
-              <li>Built 50+ projects for Linux, Windows, Android, web and terminal, distributed through Google Play, the Snap Store, Microsoft Store, a Launchpad PPA, Firefox Add-ons, the Chrome Web Store and GitHub Releases.</li>
-              <li>Shipped flagship projects including <strong>ApiWorkbench</strong> (API client at Postman parity, now on Google Play), <strong>CloudDrop</strong> (upload-only multi-cloud folder), <strong>CrossShell</strong> (Linux ↔ Windows SSH and remote desktop), <strong>DiskRescue</strong> (photo and video recovery), <strong>Kilonova</strong> (Monero wallet) and <strong>BranchPilot</strong> (visual Git GUI).</li>
-              <li>Contributed 8 merged pull requests to <strong>vtnerd/monero-lws</strong>, Monero's light-wallet server: scanner correctness, WebSocket shutdown, payment-ID decryption, admin tooling and CI.</li>
-              <li>Contributed a merged fix to <strong>rust-lang/cargo</strong> so git dependencies with paths beyond Windows' 260-character limit check out, and one to Monero's FCMP++ codebase so pool transactions keep their real hash in the daemon's JSON.</li>
-              <li>Contributed 2 merged pull requests to <strong>google/safe-bindings</strong>, adding lifetime safety to the C++ bindings for Rust's regex crate, and one to <strong>google/crubit</strong> that restored its documentation deploy; further fixes in review at Google (safe-bindings, Crubit, protobuf.dart and ten in Nearby Connections), Microsoft (CMake Tools), Discord (Embedded App SDK), Coinbase and Base (wallet SDKs), nginx (QUIC and mp4 memory-safety fixes) and Monero.</li>
-              <li>Contributed a merged fix to <strong>unstablebuild/rune</strong>, a GPU-accelerated IDE and terminal multiplexer, so it builds on platforms beyond Linux and macOS.</li>
-              <li>Now building <strong>kilnfile</strong> (in development): memory-safe content disarm and reconstruction that rebuilds untrusted files with Rust parsers, reached from C++ through google/safe-bindings.</li>
-              <li>Released Circuit Lab 1.0.0, a Flutter electronics simulator for Arduino, ESP32 and Raspberry Pi Pico that runs on the web, Linux and Windows (circuitlab.dhivalabs.com).</li>
-              <li>Bridging deep protocol research, zero-knowledge proofs, and embedded C++ systems with production-grade user software.</li>
-            </ul>
-          </div>
-
-          <!-- Zodiako -->
-          <div class="r-job">
-            <div class="r-job-header">
-              <div class="r-job-left">
-                <h3 class="r-job-role">Blockchain Developer</h3>
-                <p class="r-job-company">Zodiako Ltd</p>
-              </div>
-              <div class="r-job-right">
-                <span class="r-job-date mono">Dec 2025 — Present</span>
-                <span class="r-job-location mono">British Virgin Islands · Remote</span>
-              </div>
+            <div class="r-job-right">
+              <span class="r-job-date mono">Dec 2025 — Present</span>
+              <span class="r-job-location mono">Contract · Remote</span>
             </div>
-            <ul class="r-bullets">
-              <li>Contributing to blockchain product development for international-scale deployments.</li>
-              <li>Working across protocol design and smart contract implementation in a distributed team.</li>
-              <li>Bridging engineering rigour with product delivery timelines in a fast-moving startup context.</li>
-            </ul>
           </div>
+          <ul class="r-bullets">
+            <li>Build core C++ components for a privacy-focused chain live on mainnet, on Monero cryptographic primitives: transaction creation, wallet logic, and the node's LMDB storage and transaction layers.</li>
+            <li>Run containerised deployments with Docker and integrate the protocol with JavaScript front ends. Work directly with clients and partners on requirements, demos, integration and live issues.</li>
+            <li>Outside my project's scope, helped another team through a production security incident: found the root cause and helped fix it.</li>
+          </ul>
+        </div>
 
-          <!-- Vee4 -->
-          <div class="r-job">
-            <div class="r-job-header">
-              <div class="r-job-left">
-                <h3 class="r-job-role">Blockchain Developer</h3>
-                <p class="r-job-company">Vee4 Software</p>
-              </div>
-              <div class="r-job-right">
-                <span class="r-job-date mono">Jan 2023 — Nov 2025</span>
-                <span class="r-job-location mono">Dubai · Remote</span>
-              </div>
+        <div class="r-job">
+          <div class="r-job-header">
+            <div class="r-job-left">
+              <h3 class="r-job-role">Blockchain Developer</h3>
+              <p class="r-job-company">Vee4 Software</p>
             </div>
-            <ul class="r-bullets">
-              <li>Led end-to-end blockchain product development from research and architecture to production deployment.</li>
-              <li>Designed systems across EVM, LWS, and Monero-based (privacy) blockchain environments.</li>
-              <li>Implemented privacy-preserving cryptography including Bulletproofs++ for zero-knowledge range proofs.</li>
-              <li>Integrated ERC-4337 Account Abstraction for advanced wallet workflows and gasless UX.</li>
-              <li>Built backend services in C++, smart contracts in Solidity, and WASM / JS / TS frontends.</li>
-              <li>Applied AI/ML techniques for automation, analytics, and system optimisation.</li>
-              <li>Owned AWS infrastructure, Nginx, CI/CD pipelines, and deployment automation.</li>
-              <li>Mentored engineers and collaborated cross-functionally across product, design, and mobile teams.</li>
-            </ul>
-          </div>
-
-          <!-- Blockhash -->
-          <div class="r-job">
-            <div class="r-job-header">
-              <div class="r-job-left">
-                <h3 class="r-job-role">R&amp;D Blockchain Engineer</h3>
-                <p class="r-job-company">Blockhash Technologies</p>
-              </div>
-              <div class="r-job-right">
-                <span class="r-job-date mono">Feb 2022 — Dec 2022</span>
-                <span class="r-job-location mono">Chennai, India</span>
-              </div>
+            <div class="r-job-right">
+              <span class="r-job-date mono">Jan 2023 — Nov 2025</span>
+              <span class="r-job-location mono">Dubai · Remote</span>
             </div>
-            <ul class="r-bullets">
-              <li>Conducted blockchain, cryptography, and privacy research and translated papers into production systems.</li>
-              <li>Worked on a privacy-focused blockchain chat application released on public app stores.</li>
-              <li>Defined and enforced end-to-end security and privacy architecture at the protocol layer.</li>
-              <li>Developed secure backend servers supporting real-time encrypted messaging.</li>
-              <li>Led a small engineering team and worked with Android, iOS, and product teams.</li>
-            </ul>
           </div>
+          <ul class="r-bullets">
+            <li>Sole tech lead, research to production: owned the roadmap with product, design and mobile, and mentored the engineers. Worked directly with clients and partners on requirements, demos, integration and live issues.</li>
+            <li>Shipped multi-chain systems to production across EVM, Monero and LWS, including Bulletproofs++ range proofs and ERC-4337 account abstraction for gasless wallets.</li>
+            <li>Wrote C++ services, Solidity contracts and WASM/TypeScript front ends; owned AWS, dedicated servers, Nginx and CI/CD.</li>
+          </ul>
+        </div>
 
+        <div class="r-job">
+          <div class="r-job-header">
+            <div class="r-job-left">
+              <h3 class="r-job-role">R&amp;D Blockchain Engineer</h3>
+              <p class="r-job-company">Blockhash Technologies</p>
+            </div>
+            <div class="r-job-right">
+              <span class="r-job-date mono">Feb 2022 — Dec 2022</span>
+              <span class="r-job-location mono">Chennai, India</span>
+            </div>
+          </div>
+          <ul class="r-bullets">
+            <li>Applied cryptography research to a privacy-focused encrypted chat app released on public app stores, including its real-time messaging servers.</li>
+            <li>Led a small backend, Android and iOS team. Worked directly with clients and partners.</li>
+          </ul>
+        </div>
+
+        </section>
+
+        <div class="r-divider"></div>
+
+        <!-- PROJECTS -->
+        <section class="r-section">
+          <h2 class="r-section-title">Projects · Dhiva Labs (Apr 2026 — Present)</h2>
+          <p class="r-summary" style="margin-bottom:1rem">Run alongside Zodiako: 50+ projects built, with public releases on Google Play, the Snap Store, Microsoft Store and an Ubuntu PPA, plus Firefox and Chrome extensions. The Snap Store apps have <strong>721 weekly active installs across 95 countries</strong> (Dec 2026).</p>
+          <div class="r-projects-list">
+          <div class="r-project-item">
+            <span class="r-project-name">SecureShell Go</span>
+            <span class="r-project-desc">SSH and SFTP client for Android, Windows and Linux. Wrote a Mosh client from scratch in Dart, with AES-OCB (RFC 7253) checked against the RFC's test vectors, and an HMAC-sealed known-hosts store. 17 releases in 9 languages.</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">DiskRescue</span>
+            <span class="r-project-desc">Rust drive imaging and recovery focused on failure handling: device-aware read strategies, FAT, exFAT, NTFS and ext recovery, and JPEG, PNG and MP4 repair, tested with fault-injection and fuzz tests.</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">CloudDrop</span>
+            <span class="r-project-desc">Rust upload-only sync daemon with SQLite state, resumable uploads, retry with backoff and eight storage backends, one experimental. Never deletes in the cloud; verifies before freeing local space.</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">Campusly</span>
+            <span class="r-project-desc">Go and PostgreSQL college platform: role-based access scoped in SQL, encrypted personal data with blind indexes and payment-webhook security tests. Still in development; demoed to a college discussing a customised version.</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">DL Prism</span>
+            <span class="r-project-desc">Go LLM gateway with policy routing, a failover circuit breaker, a cost ledger and an MCP server.</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">NearShare</span>
+            <span class="r-project-desc">Independent Quick Share client with UKEY2 key exchange, mDNS and BLE discovery; 166 weekly active devices in 57 countries (Dec 2026).</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">DL Sentinel</span>
+            <span class="r-project-desc">TypeScript security scanner: 88 rules, 79 mapped to CWE, with SARIF output, a PR-diff GitHub Action and 1,531 tests.</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">lmdb-lws-backup</span>
+            <span class="r-project-desc">C++ encrypted hot backups of live LMDB (XChaCha20-Poly1305) with in-RAM verification.</span>
+          </div>
+          <div class="r-project-item">
+            <span class="r-project-name">kilnfile</span>
+            <span class="r-project-desc">In development. Memory-safe file disarm and rebuild with Rust parsers via google/safe-bindings.</span>
+          </div>
+          </div>
+        </section>
+
+        <div class="r-divider"></div>
+
+        <!-- OPEN SOURCE -->
+        <section class="r-section">
+          <h2 class="r-section-title">Open Source</h2>
+          <ul class="r-bullets r-bullets--tight">
+            <li><strong>vtnerd/monero-lws</strong> (Monero's light-wallet server): 8 merged PRs through the maintainer's review, including a scanner-stall fix reworked to ZMQ signalling at the maintainer's request.</li>
+            <li>Also merged: 2 PRs in <strong>google/safe-bindings</strong> and 1 each in <strong>rust-lang/cargo</strong>, <strong>seraphis-migration/monero</strong>, <strong>google/crubit</strong> and <strong>unstablebuild/rune</strong>: 14 merged in all.</li>
+            <li><strong>24 more under review</strong>, including 10 in <strong>google/nearby</strong> and fixes for <strong>nginx</strong>, Microsoft's CMake Tools, and Coinbase's and Discord's SDKs.</li>
+          </ul>
         </section>
 
         <div class="r-divider"></div>
@@ -206,30 +227,30 @@
           <div>
             <h2 class="r-section-title">Technical Skills</h2>
             <div class="r-skills-block">
-              <div class="r-skill-row">
-                <span class="r-skill-cat mono">Blockchain</span>
-                <span class="r-skill-list">Architecture (EVM, Monero-LWS) · Solidity &amp; Smart Contracts · ERC-4337 Account Abstraction · Privacy Protocols · Bulletproofs++</span>
-              </div>
-              <div class="r-skill-row">
-                <span class="r-skill-cat mono">Cryptography</span>
-                <span class="r-skill-list">Zero-Knowledge Proofs · Range Proofs · UKEY2 Encryption · Privacy Systems</span>
-              </div>
-              <div class="r-skill-row">
-                <span class="r-skill-cat mono">AI &amp; Systems</span>
-                <span class="r-skill-list">Local AI Gateways · Offline RAG · Computer Vision · Deep Learning · DevSecOps Scanners</span>
-              </div>
-              <div class="r-skill-row">
-                <span class="r-skill-cat mono">Languages</span>
-                <span class="r-skill-list">C++20 · Python · Go · Rust · Dart · TypeScript · JavaScript · Solidity · WASM</span>
-              </div>
-              <div class="r-skill-row">
-                <span class="r-skill-cat mono">Platforms</span>
-                <span class="r-skill-list">Linux · Windows · Android · Firefox &amp; Chrome Extensions · Google Play · Snap Store · Microsoft Store · Launchpad PPA · AWS · Docker</span>
-              </div>
-              <div class="r-skill-row">
-                <span class="r-skill-cat mono">Leadership</span>
-                <span class="r-skill-list">Tech Lead · Zero-to-One Delivery · Research-to-Production · Architecture Ownership · Team Mentorship</span>
-              </div>
+            <div class="r-skill-row">
+              <span class="r-skill-cat mono">Languages</span>
+              <span class="r-skill-list">Python · TypeScript · Go · Rust · C++20 · Dart · PHP · Solidity · SQL</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-cat mono">Systems</span>
+              <span class="r-skill-list">REST APIs · webhooks · PostgreSQL · SQLite · LMDB · MySQL · SSE · WebSocket · ZeroMQ · axum · FastAPI · Flutter</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-cat mono">Infrastructure</span>
+              <span class="r-skill-list">AWS · Linux · Docker Compose · Nginx · TLS · systemd hardening · GitHub Actions · Snap/PPA/Flatpak</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-cat mono">Engineering</span>
+              <span class="r-skill-list">distributed systems · performance tuning · production deployment · debugging live issues · integrations · observability · release automation · code review · documentation</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-cat mono">Leadership</span>
+              <span class="r-skill-list">technical ownership from research to production · mentoring engineers · cross-functional work with product, design and mobile · working with customers on requirements</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-cat mono">AI-assisted</span>
+              <span class="r-skill-list">Claude Code · multi-agent workflows · token optimisation through model routing · custom agent skills · keeping secrets out of prompts</span>
+            </div>
             </div>
           </div>
 
@@ -257,54 +278,6 @@
               <li>Quarterfinalist — Texas Instruments Innovation Challenge</li>
               <li>Finalist — Multiple national-level hackathons</li>
             </ul>
-          </div>
-        </section>
-
-        <div class="r-divider"></div>
-
-        <!-- LEADERSHIP & INNOVATION -->
-        <section class="r-section">
-          <h2 class="r-section-title">Leadership &amp; Innovation</h2>
-          <ul class="r-bullets r-bullets--tight">
-            <li>Built 50+ projects, released through Google Play, the Snap Store, Microsoft Store, a Launchpad PPA, Firefox Add-ons, the Chrome Web Store and GitHub Releases via independent laboratory Dhiva-Labs.</li>
-            <li>Fourteen merged upstream pull requests: eight in monero-lws, Monero's light-wallet server, two in Google's safe-bindings, and one each in Rust's Cargo, Monero's FCMP++ codebase, Google's Crubit and the Rune IDE.</li>
-            <li>Led national-level hackathon teams, consistently delivering beyond problem statements.</li>
-            <li>Built a real-time video conferencing system with automated agenda and meeting-minutes generation.</li>
-            <li>Developed AI-driven financial misinformation detection and monitoring systems.</li>
-            <li>Designed ML-based crime pattern analysis and hotspot prediction platforms.</li>
-          </ul>
-        </section>
-
-        <div class="r-divider"></div>
-
-        <!-- FEATURED PROJECTS -->
-        <section class="r-section">
-          <h2 class="r-section-title">Featured Projects</h2>
-          <div class="r-projects-list">
-            <div class="r-project-item">
-              <span class="r-project-name">ApiWorkbench</span>
-              <span class="r-project-desc">API client at Postman parity — collections, OpenAPI/HAR import, scripting and load tests; Google Play, Snap Store and Microsoft Store (Dart/Flutter).</span>
-            </div>
-            <div class="r-project-item">
-              <span class="r-project-name">CloudDrop</span>
-              <span class="r-project-desc">Upload-only cloud folder for Google Drive, OneDrive, Dropbox, Nextcloud, S3, SFTP and MEGA; Snap Store and Microsoft Store (Rust).</span>
-            </div>
-            <div class="r-project-item">
-              <span class="r-project-name">DiskRescue</span>
-              <span class="r-project-desc">Photo and video recovery from failing drives and SD cards, with JPEG, PNG, MP4/MOV and AVI repair (Rust).</span>
-            </div>
-            <div class="r-project-item">
-              <span class="r-project-name">Kilonova</span>
-              <span class="r-project-desc">Open-source Monero wallet with full-node or light-wallet (LWS) sync and multiple wallets (Dart/Rust).</span>
-            </div>
-            <div class="r-project-item">
-              <span class="r-project-name">Privacy Chain Protocol</span>
-              <span class="r-project-desc">Bulletproofs++ zero-knowledge range proof implementation on a custom blockchain (C++/Solidity).</span>
-            </div>
-            <div class="r-project-item">
-              <span class="r-project-name">Blockchain Chat App</span>
-              <span class="r-project-desc">Privacy-first decentralised messaging application with protocol-layer E2E encryption.</span>
-            </div>
           </div>
         </section>
 
